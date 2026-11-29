@@ -1,5 +1,5 @@
 {
-  "name": "tripprice-engineering-showcase",
+  "name": "tripprice-engineering",
   "private": true,
   "type": "module",
   "scripts": { "test": "node --test examples/*.test.js" }
