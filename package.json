@@ -1,0 +1,6 @@
+{
+  "name": "tripprice-engineering-showcase",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test examples/*.test.js" }
+}
